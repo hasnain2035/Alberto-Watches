@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alberto-Watches</title>
+    <link rel="stylesheet" href="./Assist/css/home.css">
+    <link rel="stylesheet" href="./Assist/css/technology.css">
+    <link rel="stylesheet" href="./Assist/css/footer.css">
+    <link rel="stylesheet" href="./Assist/css/home-categorie.css">
+    <link rel="stylesheet" href="./Assist/css/galllery.css">
+    <link rel="stylesheet" href="./card.info/assets/css/style.css">
+</head>
+<body>
+
+    <header class="header">
+
+<div class="logo">
+<img src="./Assist/image/Alberto Watch Company Logo.png" alt="">
+</div>
+
+<div class="nav">
+
+
+            <a href="./home.html">Home</a>
+            <a href="./card.info/product.html">Products</a>
+            <a href="../technology.html">Technology</a>
+            <a href="./Store.html">Store Locator</a>
+            <a href="./Gallery.html">Gallery</a>
+            <a href="./About.html">About Us</a>
+            <a href="./contact.html">Support / Contact</a>
+            <a href="./Sitemap.html">Site Map</a>
+
+ 
+</div>
+<div class="visiter">
+        
+
+    <div class="visitor-counter">
+        
+        Visitors: <span id="visitorCount">0</span>
+    </div>
+
+
+
+        
+</div>
+
+    </header>
+
+   <section class="hero">
+
+<div class="hero-content">
+    <h5>
+            TIMELESS ELEGANCE · KARACHI
+    </h5>
+     <h1>
+            Every Second<br>
+            Deserves <i>Elegance.</i>
+        </h1>
+ <p>
+            Discover a considered collection of luxury watches, classic <br>
+            timepieces and modern smart watches at Alberto Watch Company.
+        </p>
+
+
+</div>
+
+   </section>
+
+<section class="Categories">
+    
+     <div class="category-heading">
+        <h3>FIND YOUR STYLE</h3>    
+        <h2>Shop by <i>Category</i></h2>
+        <p>Timepieces selected for every moment and every style.</p>
+    </div>
+
+   <div class="category-container">
+
+   <div class="category-card luxury">
+    
+ <div class="category-content">
+                <h3>Luxury</h3>
+                <p>Refined statement pieces</p>
+                <a href="./card.info/product.html">Explore collection ↗</a>
+            </div>
+   </div>
+
+ <div class="category-card vintage">
+    
+ <div class="category-content">
+                <h3>Vintage</h3>
+                <p>Refined statement pieces</p>
+                <a href="./card.info/product.html">Explore collection ↗</a>
+            </div>
+   </div>
+
+ <div class="category-card smart">
+    
+ <div class="category-content">
+                <h3>Smart Watches</h3>
+                <p>Refined statement pieces</p>
+                <a href="./card.info/product.html">Explore collection ↗</a>
+            </div>
+   </div>
+
+ <div class="category-card clock">
+    
+ <div class="category-content">
+                <h3>Clock</h3>
+                <p>Refined statement pieces</p>
+                <a href="./card.info/product.html">Explore collection ↗</a>
+            </div>
+   </div>
+   </div>
+</section>
+
+
+
+ 
+  <div class="main-box" id="products">
+    <div class="inside">
+      <div class="gallery-heading">
+            <h1>Featured Products</h1>
+            <p>Explore our exclusive collection of watches</p>
+        </div>
+
+      <div class="menu" id="collections">
+        <button class="active pbtn" onclick="filterProducts('all')">All Products</button>
+        <button class="pbtn" onclick="filterProducts('luxury')">Luxury</button>
+        <button class="pbtn" onclick="filterProducts('vintage')">Vintage</button>
+        <button class="pbtn" onclick="filterProducts('smart')">Smart Watches</button>
+        <button class="pbtn" onclick="filterProducts('clocks')">Clocks</button>
+      </div>
+
+
+      <div class="cards" id="product-container"></div>
+  </div>
+
+
+
+<section class="gallery-section">
+
+        <div class="gallery-heading">
+            <h1>Our Watch Gallery</h1>
+            <p>Explore our exclusive collection of watches</p>
+        </div>
+
+        <div class="watch-gallery">
+
+            <div class="gallery-item item1">
+                <img src="./Assist/image/gallery/photo-1524592094714-0f0654e20314.jpg" alt="Classic Watch">
+            </div>
+
+            <div class="gallery-item item2">
+                <img src="./Assist/image/gallery/photo-1523275335684-37898b6baf30.jpg" alt="Luxury Watch">
+            </div>
+
+            <div class="gallery-item item3">
+                <img src="./Assist/image/gallery/3.jpg" alt="Smart Watch">
+            </div>
+
+            <div class="gallery-item item4">
+                <img src="./Assist/image/gallery/4.jpg" alt="Watch">
+            </div>
+
+            <div class="gallery-item item5">
+                <img src="./Assist/image/gallery/5.jpg" alt="Watch">
+            </div>
+
+            <div class="gallery-item item6">
+                <img src="./Assist/image/gallery/6.jpg" alt="Luxury Watch">
+            </div>
+
+            <div class="gallery-item item7">
+                <img src="./Assist/image/gallery/7.jpg" alt="Watch">
+            </div>
+
+            <div class="gallery-item item8">
+                <img src="./Assist/image/gallery/8.jpg" alt="Premium Watch">
+            </div>
+
+            <div class="gallery-item item9">
+                <img src="./Assist/image/gallery/9.jpg" alt="Watch">
+            </div>
+
+        
+
+          
+
+            
+
+        </div>
+
+    </section>
+
+
+
+    <section class="reviews-section">
+
+        <div class="reviews-heading">
+            <span>WHAT OUR CUSTOMERS SAY</span>
+            <h2>Customer <i>Reviews</i></h2>
+            <p>Real style, timeless satisfaction.</p>
+        </div>
+
+        <div class="reviews-container">
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">
+                    "Amazing quality and beautiful design.
+                    The watch looks even better in real life.
+                    Truly worth buying!"
+                </p>
+                <div class="review-user">
+                    <div class="user-img">AK</div>
+                    <div>
+                        <h3>Ahmed Khan</h3>
+                        <span>Purchased: Aero Smart X</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">
+                    "I really love the classic look of this watch.
+                    The finishing is excellent and it feels premium."
+                </p>
+                <div class="review-user">
+                    <div class="user-img">SM</div>
+                    <div>
+                        <h3>Saad Malik</h3>
+                        <span>Purchased: Heritage Classic</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">
+                    "A perfect combination of style and technology.
+                    The smartwatch features are very useful."
+                </p>
+                <div class="review-user">
+                    <div class="user-img">HU</div>
+                    <div>
+                        <h3>Hassan Usman</h3>
+                        <span>Purchased: Pulse Watch 2</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★☆</div>
+                <p class="review-text">
+                    "Beautiful vintage design and comfortable strap.
+                    I am very happy with my purchase."
+                </p>
+                <div class="review-user">
+                    <div class="user-img">ZA</div>
+                    <div>
+                        <h3>Zain Ali</h3>
+                        <span>Purchased: Golden Era</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">
+                    "The watch has a stunning appearance.
+                    Excellent design for everyday and special occasions."
+                </p>
+                <div class="review-user">
+                    <div class="user-img">RA</div>
+                    <div>
+                        <h3>Rayyan Ahmed</h3>
+                        <span>Purchased: Royal Time</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="slider-hint">← Scroll to explore more reviews →</p>
+
+    </section>
+
+
+
+   
+    <footer class="site-footer">
+        <div class="container footer-main">
+            
+            
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">
+                    
+                    <svg class="logo-svg" width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        
+                        <path d="M17 2L32 17L17 32L2 17L17 2Z" stroke="#c5a47e" stroke-width="1.3" fill="none"/>
+                        
+                        <text x="17" y="22" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#c5a47e" text-anchor="middle">A</text>
+                    </svg>
+                    
+                    <div class="brand-words">
+                        <strong class="brand-name">ALBERTO</strong>
+                        <small class="brand-subtext">WATCH COMPANY</small>
+                    </div>
+                </a>
+                <p class="tagline">Luxury · Heritage · Excellence</p>
+            </div>
+            
+            
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="./home.html">Home</a></li>
+                    <li><a href="./card.info/product.html">Products</a></li>
+                    <li><a href="./technology.html">Technology</a></li>
+                    <li><a href="./Store.html">Store Locator</a></li>
+                </ul>
+            </div>
+            
+            
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="./Gallery.html">Gallery</a></li>
+                    <li><a href="./technology.html">Price List</a></li>
+                    <li><a href="./About.html">About Us</a></li>
+                    <li><a href="./contact.html">Support</a></li>
+                </ul>
+            </div>
+            
+            
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <ul>
+                    <li><p class="contact-text">Karachi, Pakistan<br>Main Headquarters</p></li>
+                    <li><a href="mailto:info@albertowatch.example">info@albertowatch.example</a></li>
+                    <li><a href="tel:+923000000000">+92 300 000 0000</a></li>
+                </ul>
+            </div>
+            
+        </div>
+        
+        
+        <div class="container footer-bottom">
+            <span>© 2026 Alberto Watch Company. Student project demonstration.</span>
+            <a href="#home" class="back-to-top">Back to top ↑</a>
+        </div>
+    </footer>
+
+
+
+
+    
+
+<div class="bottombar" style="position: fixed; bottom: 0; right: 0; left: 0;">
+    
+    <div class="scroll">
+<div id="para" class="date"> 
+
+</div>
+<div>     ⚝ Karachi, Pakistan
+</div>
+    </div>
+
+
+</div>
+
+
+<script src="./Assist/Java Script/home-product.js"></script>
+<script src="./Assist/Java Script/home.js">
+
+
+</script>
+
+</body>
+</html>
+
+
+
+

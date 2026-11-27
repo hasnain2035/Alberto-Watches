@@ -1,0 +1,178 @@
+
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.header{
+    margin-bottom: 20px;
+}
+
+
+.tech-hero {
+     height: 450px;
+    background:
+    
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmZmfNIit92h5otfdQoCNBsrcSnPa6PvnILBpuKA354sXsAQ-UKbhJtM5N&s=10")
+        center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+   font-size: 45px;
+   font-family: Arial, sans-serif;
+   border: 3px inset gray;
+
+}
+
+.technology-section { 
+background-color: #101D2B;    color: white; 
+}
+
+.technology-layout { 
+    padding-top: 30px;
+    margin-top: 30px;
+    display: grid; 
+    grid-template-columns: .95fr 1.05fr; 
+    align-items: center; 
+    gap: 65px; 
+}
+
+.technology-image { 
+    position: relative; 
+    z-index: -20px;
+    height: 400px; 
+    overflow: hidden; 
+    border: 1px solid rgba(201,166,107,.45); 
+}
+
+.technology-image::after { position: absolute; 
+    inset: 13px; 
+    border: 1px solid rgba(255,255,255,.25); 
+    content: ""; 
+    pointer-events: none; 
+}
+
+.technology-image img { width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    overflow: hidden;
+
+}
+
+.technology-copy h2 { 
+    color: white; 
+    font-size: clamp(32px, 4vw, 43px); 
+    line-height: 1.2; 
+}
+
+.technology-copy > p:not(.eyebrow) 
+{ max-width: 510px; 
+    margin: 17px 0 25px; 
+    color: #d2cfbd; 
+    font-size: 13px; 
+    line-height: 1.8; 
+}
+.technology-copy h2{
+color: rgb(201, 179, 56);
+
+}
+
+.technology-list { 
+    border-top: 1px solid rgba(255,255,255,.15); 
+}
+
+.technology-list > div { 
+    display: flex; 
+    gap: 18px; 
+    padding: 15px 0; 
+    border-bottom: 1px solid rgba(255,255,255,.15); 
+}
+
+.technology-list > div > span { 
+    color: gold; 
+    font-family: Georgia, serif; 
+    font-size: 18px; 
+}
+
+.technology-list p { 
+    margin: 0; 
+}
+.technology-list strong { 
+    display: block; 
+    font-family: Georgia, serif; 
+    font-size: 15px; font-weight: 400; 
+}
+
+.technology-list small { display: block; 
+    margin-top: 5px; 
+    color: gold; 
+    font-size: 11px; 
+    line-height: 1.6; 
+}
+
+
+
+
+body {
+    background-color: #f1eee7;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.main-heading {
+    background-color: #142b45;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+.main-heading em {
+    color: #a4864f;
+}
+
+.section-heading {
+    color: #a4864f;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    text-align: center;
+    margin-top: 28px;
+    margin-bottom: 28px;
+}
+
+table {
+    width: 100%;
+    background-color: white;
+    border: 1px solid #142b45;
+    border-bottom: 1px solid #142b45;
+    margin-bottom: 28px;
+}
+
+th {
+    background-color: #142b45;
+    color: white;
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #142b45;
+}
+
+td {
+    color: #222;
+    padding: 9px;
+    border-bottom: 1px solid #ddd;
+}
+
+.price {
+    color: #a4864f;
+    font-weight: bold;
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "p_id": 1,
+    "p_name": "Aero Smart X",
+    "p_price": "Rs 3500",
+    "p_category": "smart",
+    "p_image": "assets/images/smart watches/img 1.webp",
+    "p_specs": "AMOLED Display \u2022 Heart Rate & Sleep Tracking \u2022 7-Day Battery",
+    "p_description": "Lightweight modern smartwatch built for daily fitness tracking, smart notifications, and all-day comfort."
+  },
+  {
+    "p_id": 2,
+    "p_name": "Pulse Watch 2",
+    "p_price": "Rs 5000",
+    "p_category": "smart",
+    "p_image": "assets/images/smart watches/img3.jpg",
+    "p_specs": "Water Resistant IP68 \u2022 Bluetooth Calling \u2022 Sports Modes",
+    "p_description": "High-performance smart timepiece with crisp touch controls, built-in microphone, and durable silicone strap."
+  },
+  {
+    "p_id": 3,
+    "p_name": "Urban Sync",
+    "p_price": "Rs 4200",
+    "p_category": "smart",
+    "p_image": "assets/images/smart watches/img 2.jpg",
+    "p_specs": "Metallic Alloy Frame \u2022 Step Counter \u2022 Fast Magnetic Charging",
+    "p_description": "Sleek urban smartwatch blending minimalist watch design with everyday health and activity tracking."
+  },
+  {
+    "p_id": 4,
+    "p_name": "Heritage Classic",
+    "p_price": "Rs 5000",
+    "p_category": "vintage",
+    "p_image": "assets/images/vintage/img 1.jpg",
+    "p_specs": "Japanese Quartz Movement \u2022 Genuine Leather Strap \u2022 Mineral Glass",
+    "p_description": "Timeless vintage dress watch crafted with classic dial markers and a soft hand-stitched leather band."
+  },
+  {
+    "p_id": 5,
+    "p_name": "Golden Era",
+    "p_price": "Rs 6500",
+    "p_category": "vintage",
+    "p_image": "assets/images/vintage/img 2.jpg",
+    "p_specs": "Gold-Tone Case \u2022 Scratch-Resistant Crystal \u2022 Water Resistant",
+    "p_description": "Inspired by mid-century watchmaking, featuring a warm golden finish and precision analog movement."
+  },
+  {
+    "p_id": 6,
+    "p_name": "Old World",
+    "p_price": "Rs 2500",
+    "p_category": "vintage",
+    "p_image": "assets/images/vintage/img 3.jpg",
+    "p_specs": "Retro Roman Numerals \u2022 Slim Case Profile \u2022 Quartz Precision",
+    "p_description": "An affordable classic timepiece offering retro charm, lightweight wear, and reliable timekeeping."
+  },
+  {
+    "p_id": 7,
+    "p_name": "Royal Time",
+    "p_price": "Rs 10000",
+    "p_category": "luxury",
+    "p_image": "assets/images/luxury/img 1.jpg",
+    "p_specs": "316L Stainless Steel \u2022 Sapphire Coated Glass \u2022 50m Water Resistance",
+    "p_description": "Flagship luxury timepiece engineered for formal occasions with a polished steel bracelet and bold dial."
+  },
+  {
+    "p_id": 8,
+    "p_name": "Imperial Gold",
+    "p_price": "Rs 8500",
+    "p_category": "luxury",
+    "p_image": "assets/images/luxury/img 2.jpg",
+    "p_specs": "Two-Tone Gold & Steel \u2022 Luminous Hands \u2022 Deployment Clasp",
+    "p_description": "Regal luxury watch combining a rich gold-accented bezel with durable stainless steel construction."
+  },
+  {
+    "p_id": 9,
+    "p_name": "Prestige Edge",
+    "p_price": "Rs 6500",
+    "p_category": "luxury",
+    "p_image": "assets/images/luxury/img 3.jpg",
+    "p_specs": "Chronograph Sub-Dials \u2022 Brushed Steel Finish \u2022 2-Year Warranty",
+    "p_description": "Modern executive watch designed with sharp lines, precision sub-dials, and a comfortable steel link strap."
+  },
+  {
+    "p_id": 10,
+    "p_name": "Mantel Hour",
+    "p_price": "Rs 1000",
+    "p_category": "clocks",
+    "p_image": "assets/images/clocks/img 1.jpg",
+    "p_specs": "Silent Non-Ticking Sweep \u2022 Solid Wood Finish \u2022 AA Battery Operated",
+    "p_description": "Compact decorative mantel clock ideal for desks, bookshelves, and bedside tables."
+  },
+  {
+    "p_id": 11,
+    "p_name": "Wall Master",
+    "p_price": "Rs 2000",
+    "p_category": "clocks",
+    "p_image": "assets/images/clocks/img 2.jpg",
+    "p_specs": "12-Inch Easy-Read Dial \u2022 Silent Quartz Movement \u2022 Durable Frame",
+    "p_description": "Classic wall clock with bold, high-contrast numbers for effortless readability across any room."
+  },
+  {
+    "p_id": 12,
+    "p_name": "Classic Quartz",
+    "p_price": "Rs 4000",
+    "p_category": "clocks",
+    "p_image": "assets/images/clocks/img 3.jpg",
+    "p_specs": "Vintage Pendulum Style \u2022 Chime Accent \u2022 High-Precision Quartz",
+    "p_description": "Statement timepiece combining traditional clock artistry with dependable modern quartz accuracy."
+  }
+]

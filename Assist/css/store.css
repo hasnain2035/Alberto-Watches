@@ -1,0 +1,56 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.store-hero {
+    margin-top: -20px;
+    width: 100%;
+    height: 590px;
+
+    background:
+        linear-gradient(
+            to right,
+            rgba(4, 20, 32, 0.98),
+            rgba(4, 20, 32, 0.65),
+            rgba(4, 20, 32, 0.1)
+        ),
+        url("../image/hero-watch.jpg");
+        background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+}
+.store-hero-content {
+    padding-left: 7%;
+    width: 650px;
+    color: white;
+}
+.store-hero-content h5 {
+    color: #d4b477;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 18px;
+}
+.store-hero-content h1 {
+    font-size: 65px;
+    line-height: 1.08;
+    margin-bottom: 25px;
+}
+.store-hero-content h1 i {
+    color: #c9a466;
+}
+.store-hero-content p {
+    font-size: 14px;
+    line-height: 25px;
+    margin-bottom: 28px;
+}
+
+
+
+
+
+

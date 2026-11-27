@@ -1,0 +1,31 @@
+[
+  {
+    "p_id": 1,
+    "p_name": "Aero Smart X",
+    "p_price": "Rs 3500",
+    "p_category": "luxury",
+    "p_image": "card.info/assets/images/luxury/img 2.jpg"
+  },
+  {
+    "p_id": 2,
+    "p_name": "Pulse Watch 2",
+    "p_price": "Rs 5000",
+    "p_category": "clocks",
+    "p_image": "card.info/assets/images/clocks/img 1.jpg"
+  },
+  {
+    "p_id": 3,
+    "p_name": "Urban Sync",
+    "p_price": "Rs 4200",
+    "p_category": "smart",
+    "p_image": "card.info/assets/images/smart watches/img 2.jpg"
+  },
+  {
+    "p_id": 4,
+    "p_name": "Heritage Classic",
+    "p_price": "Rs 5000",
+    "p_category": "vintage",
+    "p_image": "card.info/assets/images/vintage/img 1.jpg"
+  }
+  
+]

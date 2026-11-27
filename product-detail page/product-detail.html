@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alberto Watch Company - Product Modal</title>
+  <link rel="stylesheet" href="product-detail page/style.css">
+</head>
+<body>
+
+  <h1>Alberto Watch Collection</h1>
+  <p>Click any watch below to open its product details:</p>
+
+  <div class="test-buttons">
+    <button onclick="openProductDetailModal(1)">Watch 1</button>
+    <button onclick="openProductDetailModal(2)">Watch 2</button>
+    <button onclick="openProductDetailModal(3)">Watch 3</button>
+    <button onclick="openProductDetailModal(4)">Watch 4</button>
+    <button onclick="openProductDetailModal(5)">Watch 5</button>
+    <button onclick="openProductDetailModal(6)">Watch 6</button>
+  </div>
+
+  <div id="productModal" class="modal-overlay">
+    <div class="modal-box">
+      <button class="close-btn" onclick="closeProductDetailModal()">&times;</button>
+
+      <div class="modal-content">
+        <div class="modal-image">
+          <img id="modalImg" src="" alt="Watch Image">
+        </div>
+
+        <div class="modal-details">
+          <span id="modalCategory" class="badge">Category</span>
+          <h2 id="modalTitle">Watch Name</h2>
+          <p id="modalPrice" class="price">Price</p>
+          <p id="modalSpecs" class="specs">Specifications</p>
+          <p id="modalDesc" class="description">Description</p>
+          <button class="enquire-btn" onclick="enquireWatch()">Enquire Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+<div id="productModal" class="modal-overlay">...</div>
+<script src="product-detail page/product-detail.js"></script> above <script src="./assets/js/products.js"></script>.
+</body>
+</html>
